@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff6b81,#ff9ff3,#feca57,#ff6b81);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.card{
+width:90%;
+max-width:800px;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:25px;
+color:white;
+box-shadow:0 15px 40px rgba(0,0,0,.3);
+text-align:center;
+animation:fade 2s;
+position:relative;
+z-index:5;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+h2{
+margin-bottom:25px;
+font-weight:300;
+}
+
+#message{
+font-size:20px;
+line-height:1.9;
+text-align:left;
+white-space:pre-wrap;
+min-height:320px;
+}
+
+button{
+margin-top:25px;
+padding:15px 40px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+font-weight:bold;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+color:white;
+font-size:20px;
+animation:float 10s linear infinite;
+opacity:.8;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) rotate(0deg);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+footer{
+margin-top:25px;
+font-size:18px;
+font-weight:600;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>❤️ Happy Girlfriend's Day ❤️</h1>
+
+<h2>To The Most Beautiful Girl In My World 🥹💕</h2>
+
+<div id="message"></div>
+
+<button onclick="showLove()">Tap Here ❤️</button>
+
+<footer id="footer"></footer>
+
+</div>
+
+<script>
+
+const text = `Happy Girlfriend's Day My Love ❤️
+
+Today isn't just about celebrating girlfriends
+
+It's about celebrating you
+
+Thank you for loving me
+Thank you for caring about me
+Thank you for standing by me through both the good and difficult moments
+
+You have brought so much happiness into my life and I don't say that enough
+
+I know things haven't been easy lately and I know trust is built through actions
+
+I won't spend today making promises
+
+Instead I want you to know that I appreciate you
+I respect you
+And I'm grateful that you're part of my life
+
+I hope today reminds you how special you are
+May your smile never fade
+May your heart always find peace
+May your dreams come true
+And may you always know that you are deeply loved
+
+Thank you for being you ❤️
+
+Happy Girlfriend's Day My Princess 🥹💕`;
+
+let i=0;
+
+function type(){
+
+if(i<text.length){
+document.getElementById("message").innerHTML+=text.charAt(i);
+i++;
+setTimeout(type,35);
+}
+
+}
+
+type();
+
+function showLove(){
+
+document.getElementById("footer").innerHTML=
+"I Love You Today Tomorrow And Always ❤️🥹";
+
+}
+
+for(let i=0;i<35;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(6+Math.random()*5)+"s";
+
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
